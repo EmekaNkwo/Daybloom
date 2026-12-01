@@ -21,3 +21,7 @@ captures
 keystore/
 keystore.properties
 *.jks
+
+hs_err_pid30958.log
+
+hs_err_pid54638.log
